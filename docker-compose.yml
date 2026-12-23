@@ -1,0 +1,13 @@
+services:
+  webmenu:
+    build: .
+    image: webmenu:latest
+    container_name: webmenu
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./appdata:/config
+    environment:
+      PUID: "99"
+      PGID: "100"
+    restart: unless-stopped

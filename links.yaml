@@ -1,0 +1,78 @@
+# Web Menu links
+# Site title and grouped links live here.
+# Restart is not required: the server reloads this file on each request.
+
+site:
+  title: Web Menu
+  subtitle: Quick links to your sites
+groups:
+- id: search
+  title: Search
+  icon: search
+  collapsed: false
+  links:
+  - name: Google
+    url: https://www.google.com
+    icon: search
+  - name: DuckDuckGo
+    url: https://duckduckgo.com
+    icon: search
+  - name: Wikipedia
+    url: https://www.wikipedia.org
+    icon: book-open
+- id: news
+  title: News
+  icon: newspaper
+  collapsed: false
+  links:
+  - name: BBC News
+    url: https://www.bbc.com/news
+    icon: newspaper
+  - name: Reuters
+    url: https://www.reuters.com
+    icon: globe
+  - name: Hacker News
+    url: https://news.ycombinator.com
+    icon: message-square
+- id: development
+  title: Development
+  icon: code
+  collapsed: true
+  links:
+  - name: GitHub
+    url: https://github.com
+    icon: github
+  - name: GitLab
+    url: https://gitlab.com
+    icon: gitlab
+  - name: Stack Overflow
+    url: https://stackoverflow.com
+    icon: layers
+  - name: MDN Web Docs
+    url: https://developer.mozilla.org
+    icon: book-marked
+  - name: Python Docs
+    url: https://docs.python.org
+    icon: file-code
+- id: tools
+  title: Tools
+  icon: wrench
+  collapsed: true
+  links:
+  - name: Gmail
+    url: https://mail.google.com
+    icon: mail
+  - name: Google Drive
+    url: https://drive.google.com
+    icon: hard-drive
+  - name: Calendar
+    url: https://calendar.google.com
+    icon: calendar
+- id: offline-demo
+  title: Offline example
+  icon: wifi-off
+  collapsed: false
+  links:
+  - name: Unreachable demo site
+    url: https://this-site-does-not-exist-webmenu.invalid
+    icon: unplug

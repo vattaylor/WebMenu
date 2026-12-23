@@ -1,0 +1,89 @@
+# Web Menu configuration
+# Appearance and runtime settings live here.
+# Site title and grouped links are in links.yaml.
+# Restart is not required: the server reloads this file on each request.
+
+settings:
+  color_scheme: midnight
+  check_interval_seconds: 45
+  availability_timeout_seconds: 5
+  open_links_in_new_tab: true
+color_schemes:
+  midnight:
+    name: Midnight
+    background: '#0b1220'
+    surface: '#141c2e'
+    surface_alt: '#1b2540'
+    text: '#e8eefc'
+    text_muted: '#93a0bd'
+    accent: '#7eb6ff'
+    accent_text: '#0b1220'
+    border: '#2a3654'
+    danger: '#ff6b7a'
+    success: '#3dd68c'
+    shadow: rgba(0, 0, 0, 0.38)
+  daylight:
+    name: Daylight
+    background: '#f3f5f8'
+    surface: '#ffffff'
+    surface_alt: '#e8edf4'
+    text: '#1b2433'
+    text_muted: '#5c6b82'
+    accent: '#2563eb'
+    accent_text: '#ffffff'
+    border: '#d5dde8'
+    danger: '#dc2626'
+    success: '#15803d'
+    shadow: rgba(27, 36, 51, 0.08)
+  forest:
+    name: Forest
+    background: '#0e1712'
+    surface: '#16211b'
+    surface_alt: '#1d2c24'
+    text: '#e6f2ea'
+    text_muted: '#9bb5a6'
+    accent: '#6fbf8a'
+    accent_text: '#0e1712'
+    border: '#2a4034'
+    danger: '#f07178'
+    success: '#8fd4a4'
+    shadow: rgba(0, 0, 0, 0.4)
+  ocean:
+    name: Ocean
+    background: '#071820'
+    surface: '#0d2430'
+    surface_alt: '#123140'
+    text: '#e4f4fb'
+    text_muted: '#8fb4c4'
+    accent: '#3ec6d8'
+    accent_text: '#062028'
+    border: '#1e4556'
+    danger: '#ff7a85'
+    success: '#4ad6a8'
+    shadow: rgba(0, 0, 0, 0.4)
+  ember:
+    name: Ember
+    background: '#1a100c'
+    surface: '#261812'
+    surface_alt: '#332018'
+    text: '#f8ece4'
+    text_muted: '#c4a898'
+    accent: '#f0a05a'
+    accent_text: '#1a100c'
+    border: '#4a3024'
+    danger: '#ff6b6b'
+    success: '#8fce7a'
+    shadow: rgba(0, 0, 0, 0.42)
+  violet:
+    name: Violet
+    background: '#120e1c'
+    surface: '#1b1628'
+    surface_alt: '#241e34'
+    text: '#efeaf8'
+    text_muted: '#a99bc4'
+    accent: '#b794f6'
+    accent_text: '#160f24'
+    border: '#3a3152'
+    danger: '#f472b6'
+    success: '#6ee7b7'
+    shadow: rgba(0, 0, 0, 0.4)

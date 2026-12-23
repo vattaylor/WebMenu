@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Menu</title>
+    <link rel="icon" href="/icons/lucide/layout-grid.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <span class="icon brand-icon" data-icon="layout-grid" aria-hidden="true"></span>
+          <div>
+            <h1 id="site-title">Web Menu</h1>
+            <p id="site-subtitle">Quick links to your sites</p>
+          </div>
+        </div>
+
+        <label class="search-wrap">
+          <span class="icon" data-icon="search" aria-hidden="true"></span>
+          <input
+            id="search"
+            type="search"
+            placeholder="Search sites and groups"
+            autocomplete="off"
+            spellcheck="false"
+          />
+        </label>
+
+        <div class="clock-block" aria-live="polite">
+          <div class="clock-date" id="clock-date">—</div>
+          <div class="clock-time" id="clock-time">--:--:--</div>
+        </div>
+
+        <div class="scheme-wrap">
+          <span class="icon" data-icon="palette" aria-hidden="true"></span>
+          <label class="sr-only" for="scheme">Color scheme</label>
+          <select id="scheme"></select>
+        </div>
+
+        <button type="button" class="edit-toggle" id="edit-toggle">
+          <span class="icon" data-icon="pencil" aria-hidden="true"></span>
+          <span id="edit-toggle-label">Edit</span>
+        </button>
+      </header>
+
+      <div id="edit-banner" class="edit-banner hidden">
+        Edit mode: change titles, groups, sites, icons, order, and whether a group starts minimised. Drag the grip handles to reorder. Changes are saved to the YAML config.
+      </div>
+
+      <div id="site-edit" class="site-edit hidden">
+        <label>
+          Title
+          <input id="edit-site-title" type="text" maxlength="80" />
+        </label>
+        <label>
+          Subtitle
+          <input id="edit-site-subtitle" type="text" maxlength="120" />
+        </label>
+      </div>
+
+      <main id="groups" class="groups"></main>
+      <button type="button" id="add-group" class="add-btn hidden">
+        <span class="icon" data-icon="plus" aria-hidden="true"></span>
+        Add group
+      </button>
+      <p id="empty-state" class="empty-state hidden">No sites match that search.</p>
+      <p id="edit-error" class="edit-error hidden"></p>
+    </div>
+
+    <div id="icon-picker" class="picker hidden" role="dialog" aria-modal="true" aria-labelledby="picker-title">
+      <div class="picker-card">
+        <div class="picker-head">
+          <h2 id="picker-title">Choose an icon</h2>
+          <button type="button" class="icon-btn" id="picker-close" aria-label="Close icon picker">
+            <span class="icon" data-icon="x"></span>
+          </button>
+        </div>
+        <label class="search-wrap picker-search">
+          <span class="icon" data-icon="search" aria-hidden="true"></span>
+          <input id="picker-filter" type="search" placeholder="Filter icons" autocomplete="off" />
+        </label>
+        <div id="picker-grid" class="picker-grid"></div>
+      </div>
+    </div>
+
+    <script src="/js/app.js"></script>
+  </body>
+</html>

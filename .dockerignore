@@ -1,0 +1,10 @@
+.cache
+.git
+.gitignore
+__pycache__
+*.pyc
+.DS_Store
+docs
+README.md
+unraid
+docker-compose.yml
