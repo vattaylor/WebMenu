@@ -81,7 +81,7 @@ docker push ghcr.io/vattaylor/webmenu:latest
 
 Use a GitHub personal access token with `write:packages` and `read:packages`. After the first push, open the `webmenu` package on GitHub and set its visibility to **Public** so Unraid can pull it without logging in.
 
-The repository also includes `.github/workflows/docker.yml`, which can publish the image automatically after GitHub allows workflow files to be pushed.
+A GitHub Actions workflow can publish this image automatically once it is added to the repository.
 
 ### Add the container
 
@@ -355,7 +355,6 @@ WebMenu/
   Dockerfile         Container image
   docker-compose.yml Optional local Docker run
   unraid/webmenu.xml Unraid container template
-  .github/workflows  Publishes ghcr.io/vattaylor/webmenu
 ```
 
 Favicons are cached in `.cache/favicons/` when running `server.py` directly, or in `/config/.cache/favicons/` in Docker. That folder is created automatically and can be deleted if you want the icons fetched again.
