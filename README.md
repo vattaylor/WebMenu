@@ -114,6 +114,12 @@ A ready-made template is in [`unraid/webmenu.xml`](unraid/webmenu.xml).
 2. Open **Docker**, click **Add Container**, and choose **WebMenu** from the template list.
 3. Check the port and `/config` path, then click **Apply**.
 
+The template sets the container icon to [`unraid/icon.png`](unraid/icon.png). If the container was added without the template, edit it in Unraid, turn on **Advanced View**, and set **Icon URL** to:
+
+```text
+https://raw.githubusercontent.com/vattaylor/WebMenu/main/unraid/icon.png
+```
+
 ### Update the container
 
 When a new image is published, open the Web Menu container in Unraid and use **Force Update**, or enable auto-update if you use that on the server. The files in `/mnt/user/appdata/webmenu` are kept.
@@ -355,6 +361,7 @@ WebMenu/
   Dockerfile         Container image
   docker-compose.yml Optional local Docker run
   unraid/webmenu.xml Unraid container template
+  unraid/icon.png    Unraid container icon
 ```
 
 Favicons are cached in `.cache/favicons/` when running `server.py` directly, or in `/config/.cache/favicons/` in Docker. That folder is created automatically and can be deleted if you want the icons fetched again.
