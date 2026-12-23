@@ -71,7 +71,17 @@ Image: `ghcr.io/vattaylor/webmenu:latest`
 
 The container listens on port `8080` and stores `config.yaml`, `links.yaml`, and the favicon cache in `/config`.
 
-Wait until the GitHub Action **Publish Docker image** has finished on [the repository](https://github.com/vattaylor/WebMenu) before the first pull. After that, Unraid can download the image.
+Publish the image to GitHub Container Registry before the first Unraid pull. From a machine with Docker, in the project folder:
+
+```bash
+echo YOUR_GITHUB_TOKEN | docker login ghcr.io -u vattaylor --password-stdin
+docker build -t ghcr.io/vattaylor/webmenu:latest .
+docker push ghcr.io/vattaylor/webmenu:latest
+```
+
+Use a GitHub personal access token with `write:packages` and `read:packages`. After the first push, open the `webmenu` package on GitHub and set its visibility to **Public** so Unraid can pull it without logging in.
+
+The repository also includes `.github/workflows/docker.yml`, which can publish the image automatically after GitHub allows workflow files to be pushed.
 
 ### Add the container
 
